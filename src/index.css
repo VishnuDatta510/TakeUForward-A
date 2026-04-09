@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #d1d5db;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.ruled-paper {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent calc(1.75rem - 1px),
+    #d1d5db calc(1.75rem - 1px),
+    #d1d5db 1.75rem
+  );
+  background-size: 100% 1.75rem;
+  line-height: 1.75rem;
+}
+
+.ruled-textarea {
+  line-height: 1.75rem;
+  background: transparent;
+  resize: none;
+  outline: none;
+  border: none;
+  width: 100%;
+  height: 100%;
+  color: #374151;
+  font-size: 0.8rem;
+  font-family: inherit;
+  padding: 0;
+}
+
+.ruled-textarea::placeholder {
+  color: #9ca3af;
+}
